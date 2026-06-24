@@ -1,0 +1,10 @@
+1.
+将标注的csv文件放到GCNdata中的类别文件夹中，名字修改为类似“none-001-0001”，类别加编号的形式
+2.
+python proposser.py --ann_dir ./GCNdata --out_dir ./fish_dataset --K 25 --features cx cy --order_by x --test_size 0.2 --col_map "frame=0,id=2,x=3,y=4,w=5,h=6" --normalize_coords frame_diag --normalize_sizes
+#划分数据集、将数据转换成npz形式
+3.
+python "Feeder Precompute Adj and Save.py" --input ./fish_dataset/train_group.npz --knn 4 --features_idx 0 1
+python "Feeder Precompute Adj and Save.py" --input ./fish_dataset/test_group.npz --knn 4 --features_idx 0 1
+#生成动态邻接矩阵
+3.python main.py #训练模型

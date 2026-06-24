@@ -1,0 +1,141 @@
+amp_opt_level: 1
+assume_yes: false
+base_lr: 0.001
+batch_size: 8
+bone: false
+checkpoint: null
+config: ./config/ntu_sub/train_joint.yaml
+debug: false
+device:
+- 0
+eval_interval: 1
+eval_start: 1
+feeder: feeders.fusion_feeder.Feeder
+forward_batch_size: 8
+half: false
+ignore_weights: []
+labeling_mode: None
+log_interval: 100
+lr_ratio: 0.001
+model: model.dual_fusion.DualFusionNet
+model_args:
+  dropout: 0.5
+  freeze_backbone: false
+  graph_model: model.gcn_devLSTM.Model
+  graph_model_args:
+    choose_model: LSTM
+    coord_channel_idx:
+    - 0
+    - 1
+    dilation:
+    - - 1
+      - 1
+    - - 1
+      - 1
+    - - 1
+      - 1
+    graph: graph.distance_weighted.AdjMatrixGraph
+    graph_params:
+      knn: 4
+      method: gaussian
+      normalize: null
+      self_connection: true
+      sigma: null
+      thresh: null
+    hidden_size:
+    - 64
+    - 64
+    - 64
+    in_channels: 2
+    kernel_size:
+    - 3
+    - 3
+    - 3
+    labeling_mode: null
+    num_class: 3
+    num_gcn_scales: 3
+    num_person: 1
+    num_point: 25
+    stride:
+    - 1
+    - 1
+    - 1
+    use_dynamic_graph: true
+  hidden_dim: 256
+  num_class: 3
+  rgb_model: model.DSCMT.TSN
+  rgb_model_args:
+    base_model: resnet50
+    before_softmax: true
+    consensus_type: avg
+    crop_num: 1
+    dropout: 0.5
+    modality: RGB
+    num_class: 3
+    num_segments: 5
+    partial_bn: true
+model_saved_name: ''
+nesterov: true
+num_epoch: 50
+num_worker: 0
+optimizer: SGD
+optimizer_states: null
+phase: train
+print_log: true
+save_interval: 1
+save_score: false
+seed: 1
+show_topk:
+- 1
+- 5
+start_epoch: 0
+step:
+- 20
+- 40
+test_batch_size: 8
+test_feeder_args:
+  bone: false
+  debug: false
+  graph_npz_path: ./fish_dataset/test_group.npz
+  image_tmpl: img_{:05d}.jpg
+  list_file: ./train_test_files/test_list.txt
+  modality: RGB
+  new_length: 1
+  normalization: false
+  num_segments: 5
+  p_interval:
+  - 1
+  random_choose: false
+  random_move: false
+  random_rot: false
+  random_shift: false
+  rgb_root: ./your_rgb_root
+  test_mode: true
+  transform: null
+  vel: false
+  window_size: 62
+train_feeder_args:
+  bone: false
+  debug: false
+  graph_npz_path: ./fish_dataset/train_group.npz
+  image_tmpl: img_{:05d}.jpg
+  list_file: ./train_test_files/train_list.txt
+  modality: RGB
+  new_length: 1
+  normalization: false
+  num_segments: 5
+  p_interval:
+  - 1
+  random_choose: false
+  random_move: false
+  random_rot: false
+  random_shift: true
+  rgb_root: ./your_rgb_root
+  test_mode: false
+  transform: null
+  vel: false
+  window_size: 62
+warm_up_epoch: 3
+weight_decay: 0.0003
+weights: null
+work_dir: ./work_dir/fish_behavior/exp1

@@ -1,0 +1,104 @@
+work_dir: ./work_dir/fish_behavior/exp1
+
+# feeder
+feeder: feeders.fusion_feeder.Feeder
+train_feeder_args:
+  rgb_root: ./your_rgb_root
+  list_file: ./train_test_files/train_list.txt
+  graph_npz_path: ./fish_dataset/train_group.npz
+  image_tmpl: img_{:05d}.jpg
+  transform: null
+  num_segments: 5
+  new_length: 1
+  modality: RGB
+  debug: false
+  random_choose: false
+  random_shift: true
+  random_move: false
+  window_size: 62
+  normalization: false
+  random_rot: false
+  p_interval: [1]
+  vel: false
+  bone: false
+  test_mode: false
+
+test_feeder_args:
+  rgb_root: ./your_rgb_root
+  list_file: ./train_test_files/test_list.txt
+  graph_npz_path: ./fish_dataset/test_group.npz
+  image_tmpl: img_{:05d}.jpg
+  transform: null
+  num_segments: 5
+  new_length: 1
+  modality: RGB
+  debug: false
+  random_choose: false
+  random_shift: false
+  random_move: false
+  window_size: 62
+  normalization: false
+  random_rot: false
+  p_interval: [1]
+  vel: false
+  bone: false
+  test_mode: true
+
+# model
+model: model.dual_fusion.DualFusionNet
+model_args:
+  rgb_model: model.DSCMT.TSN
+  rgb_model_args:
+    num_class: 3
+    num_segments: 5
+    modality: RGB
+    base_model: resnet50
+    consensus_type: avg
+    before_softmax: true
+    dropout: 0.5
+    crop_num: 1
+    partial_bn: true
+
+  graph_model: model.gcn_devLSTM.Model
+  graph_model_args:
+    num_class: 3
+    num_point: 25
+    num_person: 1
+    num_gcn_scales: 3
+    graph: graph.distance_weighted.AdjMatrixGraph
+    labeling_mode: null
+    choose_model: LSTM
+    hidden_size: [64, 64, 64]
+    kernel_size: [3, 3, 3]
+    stride: [1, 1, 1]
+    dilation: [[1,1], [1,1], [1,1]]
+    in_channels: 2
+    coord_channel_idx: [0, 1]
+    use_dynamic_graph: true
+    graph_params:
+      method: gaussian
+      knn: 4
+      sigma: null
+      thresh: null
+      normalize: null
+      self_connection: true
+
+  num_class: 3
+  hidden_dim: 256
+  dropout: 0.5
+  freeze_backbone: false
+
+# optim
+weight_decay: 0.0003
+base_lr: 0.001
+step: [10, 20, 40]
+warm_up_epoch: 3
+
+# training
+num_epoch: 50
+device: [0]
+batch_size: 2
+forward_batch_size: 2
+test_batch_size: 2
+nesterov: true
+num_worker: 4

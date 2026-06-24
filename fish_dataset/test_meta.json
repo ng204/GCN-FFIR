@@ -1,0 +1,452 @@
+[
+  {
+    "video_name": "none-001-0008",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\none\\none-001-0008.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 0,
+    "label_name": "none",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "none-001-0013",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\none\\none-001-0013.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 0,
+    "label_name": "none",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "none-001-0026",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\none\\none-001-0026.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 0,
+    "label_name": "none",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "none-001-0027",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\none\\none-001-0027.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 0,
+    "label_name": "none",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "none-001-0028",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\none\\none-001-0028.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 0,
+    "label_name": "none",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "none-001-0030",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\none\\none-001-0030.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 0,
+    "label_name": "none",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "none-001-0034",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\none\\none-001-0034.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 0,
+    "label_name": "none",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "none-001-0037",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\none\\none-001-0037.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 0,
+    "label_name": "none",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "none-001-0038",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\none\\none-001-0038.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 0,
+    "label_name": "none",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "strong-001-0005",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\strong\\strong-001-0005.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 1,
+    "label_name": "strong",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "strong-001-0006",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\strong\\strong-001-0006.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 1,
+    "label_name": "strong",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "strong-001-0007",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\strong\\strong-001-0007.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 1,
+    "label_name": "strong",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "strong-001-0008",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\strong\\strong-001-0008.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 1,
+    "label_name": "strong",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "strong-001-0009",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\strong\\strong-001-0009.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 1,
+    "label_name": "strong",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "strong-001-0018",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\strong\\strong-001-0018.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 1,
+    "label_name": "strong",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "strong-001-0025",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\strong\\strong-001-0025.csv",
+    "frame_interval": [
+      0,
+      64
+    ],
+    "label_int": 1,
+    "label_name": "strong",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "strong-001-0029",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\strong\\strong-001-0029.csv",
+    "frame_interval": [
+      0,
+      64
+    ],
+    "label_int": 1,
+    "label_name": "strong",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "strong-001-0036",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\strong\\strong-001-0036.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 1,
+    "label_name": "strong",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "strong-001-0040",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\strong\\strong-001-0040.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 1,
+    "label_name": "strong",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "weak-001-0006",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\weak\\weak-001-0006.csv",
+    "frame_interval": [
+      0,
+      64
+    ],
+    "label_int": 2,
+    "label_name": "weak",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "weak-001-0007",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\weak\\weak-001-0007.csv",
+    "frame_interval": [
+      0,
+      64
+    ],
+    "label_int": 2,
+    "label_name": "weak",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "weak-001-0008",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\weak\\weak-001-0008.csv",
+    "frame_interval": [
+      0,
+      64
+    ],
+    "label_int": 2,
+    "label_name": "weak",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "weak-001-0009",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\weak\\weak-001-0009.csv",
+    "frame_interval": [
+      0,
+      64
+    ],
+    "label_int": 2,
+    "label_name": "weak",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "weak-001-0013",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\weak\\weak-001-0013.csv",
+    "frame_interval": [
+      0,
+      64
+    ],
+    "label_int": 2,
+    "label_name": "weak",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  },
+  {
+    "video_name": "weak-001-0020",
+    "csv_path": "D:\\pycharm\\GCN-DevLSTM-main\\GCNdata\\weak\\weak-001-0020.csv",
+    "frame_interval": [
+      0,
+      61
+    ],
+    "label_int": 2,
+    "label_name": "weak",
+    "K": 25,
+    "features": [
+      "cx",
+      "cy"
+    ],
+    "ordering": "x",
+    "normalize_coords": "frame_diag",
+    "normalize_sizes": true
+  }
+]

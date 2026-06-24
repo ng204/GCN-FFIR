@@ -1,0 +1,3242 @@
+{
+  "name": "A0-001-0002",
+  "fps": 25,
+  "width": 1920,
+  "height": 1080,
+  "label": 0,
+  "frames": [
+    [
+      {
+        "bbox": [
+          875,
+          965,
+          1028,
+          1044
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          951.5,
+          1004.5
+        ],
+        "area": 0.005828993055555555,
+        "class": "left",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1415,
+          657,
+          1523,
+          751
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1469.0,
+          704.0
+        ],
+        "area": 0.004895833333333334,
+        "class": "right",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1326,
+          723,
+          1423,
+          828
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1374.5,
+          775.5
+        ],
+        "area": 0.004911747685185185,
+        "class": "occluded",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1207,
+          643,
+          1353,
+          758
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1280.0,
+          700.5
+        ],
+        "area": 0.008097029320987654,
+        "class": "occluded",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1118,
+          685,
+          1178,
+          790
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1148.0,
+          737.5
+        ],
+        "area": 0.0030381944444444445,
+        "class": "mid",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1146,
+          560,
+          1196,
+          678
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1171.0,
+          619.0
+        ],
+        "area": 0.0028452932098765433,
+        "class": "mid",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1059,
+          520,
+          1108,
+          668
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1083.5,
+          594.0
+        ],
+        "area": 0.0034972993827160495,
+        "class": "mid",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          919,
+          462,
+          1033,
+          600
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          976.0,
+          531.0
+        ],
+        "area": 0.007586805555555556,
+        "class": "occluded",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1020,
+          481,
+          1072,
+          567
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1046.0,
+          524.0
+        ],
+        "area": 0.002156635802469136,
+        "class": "mid",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          676,
+          300,
+          737,
+          371
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          706.5,
+          335.5
+        ],
+        "area": 0.0020886381172839506,
+        "class": "mid",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          546,
+          223,
+          633,
+          301
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          589.5,
+          262.0
+        ],
+        "area": 0.0032725694444444443,
+        "class": "left",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          757,
+          482,
+          823,
+          644
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          790.0,
+          563.0
+        ],
+        "area": 0.00515625,
+        "class": "mid",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          903,
+          324,
+          1027,
+          449
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          965.0,
+          386.5
+        ],
+        "area": 0.007474922839506173,
+        "class": "occluded",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1033,
+          347,
+          1140,
+          433
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1086.5,
+          390.0
+        ],
+        "area": 0.004437692901234568,
+        "class": "occluded",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1051,
+          427,
+          1179,
+          506
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1115.0,
+          466.5
+        ],
+        "area": 0.004876543209876543,
+        "class": "occluded",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1426,
+          511,
+          1473,
+          617
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1449.5,
+          564.0
+        ],
+        "area": 0.0024025848765432097,
+        "class": "mid",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1334,
+          471,
+          1419,
+          611
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1376.5,
+          541.0
+        ],
+        "area": 0.005738811728395062,
+        "class": "occluded",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1261,
+          519,
+          1304,
+          641
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1282.5,
+          580.0
+        ],
+        "area": 0.0025298996913580246,
+        "class": "mid",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1172,
+          503,
+          1248,
+          605
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1210.0,
+          554.0
+        ],
+        "area": 0.003738425925925926,
+        "class": "left",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1178,
+          368,
+          1283,
+          481
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1230.5,
+          424.5
+        ],
+        "area": 0.00572193287037037,
+        "class": "occluded",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1215,
+          276,
+          1337,
+          368
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1276.0,
+          322.0
+        ],
+        "area": 0.005412808641975309,
+        "class": "occluded",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1018,
+          199,
+          1134,
+          310
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1076.0,
+          254.5
+        ],
+        "area": 0.006209490740740741,
+        "class": "occluded",
+        "frame_id": 0
+      },
+      {
+        "bbox": [
+          1288,
+          391,
+          1380,
+          459
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1334.0,
+          425.0
+        ],
+        "area": 0.003016975308641975,
+        "class": "occluded",
+        "frame_id": 0
+      }
+    ],
+    [
+      {
+        "bbox": [
+          850,
+          960,
+          989,
+          1079
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          919.5,
+          1019.5
+        ],
+        "area": 0.007976948302469136,
+        "class": "left",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          677,
+          415,
+          761,
+          586
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          719.0,
+          500.5
+        ],
+        "area": 0.006927083333333334,
+        "class": "occluded",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1071,
+          902,
+          1216,
+          971
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1143.5,
+          936.5
+        ],
+        "area": 0.0048249421296296295,
+        "class": "right",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1157,
+          765,
+          1240,
+          906
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1198.5,
+          835.5
+        ],
+        "area": 0.00564380787037037,
+        "class": "left",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1152,
+          690,
+          1278,
+          791
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1215.0,
+          740.5
+        ],
+        "area": 0.006137152777777778,
+        "class": "left",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1282,
+          587,
+          1426,
+          767
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1354.0,
+          677.0
+        ],
+        "area": 0.0125,
+        "class": "occluded",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1466,
+          592,
+          1502,
+          700
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1484.0,
+          646.0
+        ],
+        "area": 0.001875,
+        "class": "mid",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1489,
+          638,
+          1542,
+          746
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1515.5,
+          692.0
+        ],
+        "area": 0.0027604166666666667,
+        "class": "mid",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          556,
+          174,
+          634,
+          211
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          595.0,
+          192.5
+        ],
+        "area": 0.0013917824074074073,
+        "class": "mid",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          548,
+          269,
+          652,
+          307
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          600.0,
+          288.0
+        ],
+        "area": 0.0019058641975308642,
+        "class": "mid",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          904,
+          334,
+          1020,
+          429
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          962.0,
+          381.5
+        ],
+        "area": 0.005314429012345679,
+        "class": "occluded",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1071,
+          465,
+          1193,
+          564
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1132.0,
+          514.5
+        ],
+        "area": 0.0058246527777777776,
+        "class": "occluded",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1161,
+          537,
+          1282,
+          679
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1221.5,
+          608.0
+        ],
+        "area": 0.008286072530864198,
+        "class": "occluded",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1348,
+          469,
+          1466,
+          575
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1407.0,
+          522.0
+        ],
+        "area": 0.006032021604938272,
+        "class": "occluded",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1081,
+          404,
+          1177,
+          459
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1129.0,
+          431.5
+        ],
+        "area": 0.0025462962962962965,
+        "class": "left",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          917,
+          198,
+          1059,
+          291
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          988.0,
+          244.5
+        ],
+        "area": 0.00636863425925926,
+        "class": "occluded",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          684,
+          180,
+          794,
+          251
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          739.0,
+          215.5
+        ],
+        "area": 0.0037663966049382718,
+        "class": "occluded",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1005,
+          416,
+          1074,
+          562
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1039.5,
+          489.0
+        ],
+        "area": 0.004858217592592593,
+        "class": "occluded",
+        "frame_id": 1
+      },
+      {
+        "bbox": [
+          1062,
+          556,
+          1169,
+          631
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1115.5,
+          593.5
+        ],
+        "area": 0.0038700810185185184,
+        "class": "left",
+        "frame_id": 1
+      }
+    ],
+    [
+      {
+        "bbox": [
+          820,
+          713,
+          930,
+          812
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          875.0,
+          762.5
+        ],
+        "area": 0.0052517361111111115,
+        "class": "left",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          643,
+          640,
+          730,
+          760
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          686.5,
+          700.0
+        ],
+        "area": 0.0050347222222222225,
+        "class": "mid",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          641,
+          405,
+          734,
+          474
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          687.5,
+          439.5
+        ],
+        "area": 0.0030946180555555558,
+        "class": "right",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1237,
+          723,
+          1330,
+          809
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1283.5,
+          766.0
+        ],
+        "area": 0.003857060185185185,
+        "class": "left",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1365,
+          806,
+          1483,
+          931
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1424.0,
+          868.5
+        ],
+        "area": 0.007113233024691358,
+        "class": "left",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1353,
+          736,
+          1434,
+          861
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1393.5,
+          798.5
+        ],
+        "area": 0.0048828125,
+        "class": "left",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1325,
+          669,
+          1378,
+          810
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1351.5,
+          739.5
+        ],
+        "area": 0.003603877314814815,
+        "class": "mid",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          920,
+          466,
+          983,
+          586
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          951.5,
+          526.0
+        ],
+        "area": 0.0036458333333333334,
+        "class": "mid",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          922,
+          361,
+          993,
+          460
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          957.5,
+          410.5
+        ],
+        "area": 0.0033897569444444444,
+        "class": "right",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1031,
+          418,
+          1150,
+          530
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1090.5,
+          474.0
+        ],
+        "area": 0.006427469135802469,
+        "class": "occluded",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1045,
+          521,
+          1168,
+          606
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1106.5,
+          563.5
+        ],
+        "area": 0.0050419560185185185,
+        "class": "occluded",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1047,
+          596,
+          1111,
+          715
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1079.0,
+          655.5
+        ],
+        "area": 0.0036728395061728395,
+        "class": "mid",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1123,
+          613,
+          1193,
+          743
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1158.0,
+          678.0
+        ],
+        "area": 0.0043885030864197535,
+        "class": "mid",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1168,
+          673,
+          1289,
+          746
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1228.5,
+          709.5
+        ],
+        "area": 0.004259741512345679,
+        "class": "left",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1220,
+          596,
+          1362,
+          664
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1291.0,
+          630.0
+        ],
+        "area": 0.0046566358024691355,
+        "class": "occluded",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1374,
+          596,
+          1447,
+          709
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1410.5,
+          652.5
+        ],
+        "area": 0.003978105709876543,
+        "class": "occluded",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          986,
+          319,
+          1092,
+          414
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1039.0,
+          366.5
+        ],
+        "area": 0.004856288580246913,
+        "class": "occluded",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1006,
+          468,
+          1052,
+          564
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1029.0,
+          516.0
+        ],
+        "area": 0.0021296296296296298,
+        "class": "mid",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          971,
+          210,
+          1114,
+          312
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1042.5,
+          261.0
+        ],
+        "area": 0.0070341435185185186,
+        "class": "occluded",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1311,
+          501,
+          1419,
+          594
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1365.0,
+          547.5
+        ],
+        "area": 0.00484375,
+        "class": "occluded",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1164,
+          480,
+          1248,
+          579
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1206.0,
+          529.5
+        ],
+        "area": 0.0040104166666666665,
+        "class": "occluded",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          1247,
+          306,
+          1355,
+          407
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1301.0,
+          356.5
+        ],
+        "area": 0.005260416666666667,
+        "class": "occluded",
+        "frame_id": 2
+      },
+      {
+        "bbox": [
+          533,
+          202,
+          616,
+          285
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          574.5,
+          243.5
+        ],
+        "area": 0.003322241512345679,
+        "class": "left",
+        "frame_id": 2
+      }
+    ],
+    [
+      {
+        "bbox": [
+          446,
+          776,
+          540,
+          893
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          493.0,
+          834.5
+        ],
+        "area": 0.005303819444444444,
+        "class": "mid",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          998,
+          732,
+          1096,
+          853
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1047.0,
+          792.5
+        ],
+        "area": 0.0057185570987654324,
+        "class": "left",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          720,
+          610,
+          847,
+          681
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          783.5,
+          645.5
+        ],
+        "area": 0.004348476080246914,
+        "class": "left",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1082,
+          686,
+          1164,
+          752
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1123.0,
+          719.0
+        ],
+        "area": 0.0026099537037037037,
+        "class": "left",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1006,
+          614,
+          1079,
+          723
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1042.5,
+          668.5
+        ],
+        "area": 0.0038372878086419754,
+        "class": "right",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1156,
+          661,
+          1248,
+          747
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1202.0,
+          704.0
+        ],
+        "area": 0.0038155864197530866,
+        "class": "occluded",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1160,
+          756,
+          1207,
+          897
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1183.5,
+          826.5
+        ],
+        "area": 0.003195891203703704,
+        "class": "mid",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1213,
+          737,
+          1255,
+          822
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1234.0,
+          779.5
+        ],
+        "area": 0.0017216435185185186,
+        "class": "mid",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1256,
+          720,
+          1375,
+          792
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1315.5,
+          756.0
+        ],
+        "area": 0.004131944444444444,
+        "class": "left",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1251,
+          661,
+          1388,
+          735
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1319.5,
+          698.0
+        ],
+        "area": 0.004889081790123457,
+        "class": "occluded",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1434,
+          605,
+          1523,
+          669
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1478.5,
+          637.0
+        ],
+        "area": 0.0027469135802469136,
+        "class": "occluded",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1394,
+          514,
+          1471,
+          643
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1432.5,
+          578.5
+        ],
+        "area": 0.004790219907407407,
+        "class": "occluded",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          937,
+          500,
+          1107,
+          620
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1022.0,
+          560.0
+        ],
+        "area": 0.009837962962962963,
+        "class": "occluded",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1085,
+          517,
+          1255,
+          650
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1170.0,
+          583.5
+        ],
+        "area": 0.010903742283950617,
+        "class": "occluded",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1263,
+          572,
+          1346,
+          661
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1304.5,
+          616.5
+        ],
+        "area": 0.003562403549382716,
+        "class": "occluded",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1037,
+          404,
+          1112,
+          485
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1074.5,
+          444.5
+        ],
+        "area": 0.0029296875,
+        "class": "left",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          886,
+          325,
+          962,
+          444
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          924.0,
+          384.5
+        ],
+        "area": 0.004361496913580247,
+        "class": "occluded",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1079,
+          370,
+          1152,
+          445
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1115.5,
+          407.5
+        ],
+        "area": 0.002640335648148148,
+        "class": "left",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1140,
+          397,
+          1191,
+          483
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1165.5,
+          440.0
+        ],
+        "area": 0.002115162037037037,
+        "class": "mid",
+        "frame_id": 3
+      },
+      {
+        "bbox": [
+          1229,
+          321,
+          1353,
+          393
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1291.0,
+          357.0
+        ],
+        "area": 0.0043055555555555555,
+        "class": "mid",
+        "frame_id": 3
+      }
+    ],
+    [
+      {
+        "bbox": [
+          584,
+          736,
+          733,
+          802
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          658.5,
+          769.0
+        ],
+        "area": 0.004742476851851852,
+        "class": "right",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          671,
+          835,
+          801,
+          986
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          736.0,
+          910.5
+        ],
+        "area": 0.009466628086419753,
+        "class": "left",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          832,
+          874,
+          969,
+          953
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          900.5,
+          913.5
+        ],
+        "area": 0.005219425154320988,
+        "class": "right",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1057,
+          808,
+          1120,
+          953
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1088.5,
+          880.5
+        ],
+        "area": 0.004405381944444444,
+        "class": "mid",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1074,
+          762,
+          1227,
+          841
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1150.5,
+          801.5
+        ],
+        "area": 0.005828993055555555,
+        "class": "left",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1068,
+          603,
+          1121,
+          758
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1094.5,
+          680.5
+        ],
+        "area": 0.0039617091049382715,
+        "class": "mid",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1127,
+          578,
+          1175,
+          723
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1151.0,
+          650.5
+        ],
+        "area": 0.0033564814814814816,
+        "class": "mid",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1178,
+          666,
+          1281,
+          778
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1229.5,
+          722.0
+        ],
+        "area": 0.005563271604938271,
+        "class": "mid",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1345,
+          636,
+          1442,
+          750
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1393.5,
+          693.0
+        ],
+        "area": 0.00533275462962963,
+        "class": "left",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1418,
+          621,
+          1461,
+          756
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1439.5,
+          688.5
+        ],
+        "area": 0.0027994791666666667,
+        "class": "mid",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1437,
+          718,
+          1496,
+          846
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1466.5,
+          782.0
+        ],
+        "area": 0.0036419753086419752,
+        "class": "mid",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1408,
+          529,
+          1534,
+          626
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1471.0,
+          577.5
+        ],
+        "area": 0.0058940972222222224,
+        "class": "occluded",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1498,
+          385,
+          1548,
+          503
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1523.0,
+          444.0
+        ],
+        "area": 0.0028452932098765433,
+        "class": "mid",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          975,
+          442,
+          1077,
+          562
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1026.0,
+          502.0
+        ],
+        "area": 0.005902777777777778,
+        "class": "occluded",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          895,
+          499,
+          975,
+          576
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          935.0,
+          537.5
+        ],
+        "area": 0.002970679012345679,
+        "class": "right",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          905,
+          344,
+          1071,
+          426
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          988.0,
+          385.0
+        ],
+        "area": 0.006564429012345679,
+        "class": "occluded",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1141,
+          411,
+          1181,
+          536
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1161.0,
+          473.5
+        ],
+        "area": 0.0024112654320987653,
+        "class": "mid",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1064,
+          220,
+          1201,
+          268
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1132.5,
+          244.0
+        ],
+        "area": 0.003171296296296296,
+        "class": "right",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          951,
+          252,
+          1050,
+          307
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1000.5,
+          279.5
+        ],
+        "area": 0.0026258680555555558,
+        "class": "right",
+        "frame_id": 4
+      },
+      {
+        "bbox": [
+          1000,
+          160,
+          1082,
+          202
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1041.0,
+          181.0
+        ],
+        "area": 0.0016608796296296296,
+        "class": "right",
+        "frame_id": 4
+      }
+    ],
+    [
+      {
+        "bbox": [
+          907,
+          792,
+          1043,
+          914
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          975.0,
+          853.0
+        ],
+        "area": 0.008001543209876543,
+        "class": "right",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          984,
+          695,
+          1104,
+          794
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1044.0,
+          744.5
+        ],
+        "area": 0.005729166666666666,
+        "class": "right",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          1125,
+          727,
+          1218,
+          820
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1171.5,
+          773.5
+        ],
+        "area": 0.004171006944444444,
+        "class": "left",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          1215,
+          674,
+          1383,
+          828
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1299.0,
+          751.0
+        ],
+        "area": 0.012476851851851852,
+        "class": "occluded",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          1039,
+          509,
+          1159,
+          637
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1099.0,
+          573.0
+        ],
+        "area": 0.007407407407407408,
+        "class": "occluded",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          901,
+          442,
+          1034,
+          525
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          967.5,
+          483.5
+        ],
+        "area": 0.0053235918209876545,
+        "class": "occluded",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          1152,
+          576,
+          1200,
+          716
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1176.0,
+          646.0
+        ],
+        "area": 0.0032407407407407406,
+        "class": "mid",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          1089,
+          645,
+          1162,
+          723
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1125.5,
+          684.0
+        ],
+        "area": 0.0027459490740740743,
+        "class": "right",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          1211,
+          609,
+          1334,
+          667
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1272.5,
+          638.0
+        ],
+        "area": 0.0034403935185185184,
+        "class": "left",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          1341,
+          560,
+          1475,
+          638
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1408.0,
+          599.0
+        ],
+        "area": 0.005040509259259259,
+        "class": "occluded",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          1035,
+          380,
+          1154,
+          436
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1094.5,
+          408.0
+        ],
+        "area": 0.0032137345679012345,
+        "class": "right",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          882,
+          305,
+          956,
+          358
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          919.0,
+          331.5
+        ],
+        "area": 0.0018913966049382716,
+        "class": "right",
+        "frame_id": 5
+      },
+      {
+        "bbox": [
+          887,
+          182,
+          935,
+          261
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          911.0,
+          221.5
+        ],
+        "area": 0.0018287037037037037,
+        "class": "mid",
+        "frame_id": 5
+      }
+    ],
+    [
+      {
+        "bbox": [
+          833,
+          610,
+          944,
+          695
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          888.5,
+          652.5
+        ],
+        "area": 0.00455005787037037,
+        "class": "left",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          872,
+          732,
+          1019,
+          863
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          945.5,
+          797.5
+        ],
+        "area": 0.009286747685185184,
+        "class": "right",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          1051,
+          803,
+          1109,
+          984
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1080.0,
+          893.5
+        ],
+        "area": 0.005062692901234568,
+        "class": "mid",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          1212,
+          563,
+          1284,
+          681
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1248.0,
+          622.0
+        ],
+        "area": 0.004097222222222223,
+        "class": "occluded",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          1192,
+          864,
+          1249,
+          1006
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1220.5,
+          935.0
+        ],
+        "area": 0.0039033564814814816,
+        "class": "mid",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          1348,
+          757,
+          1431,
+          888
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1389.5,
+          822.5
+        ],
+        "area": 0.005243537808641975,
+        "class": "right",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          1301,
+          651,
+          1368,
+          792
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1334.5,
+          721.5
+        ],
+        "area": 0.004555844907407408,
+        "class": "mid",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          1269,
+          557,
+          1454,
+          703
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1361.5,
+          630.0
+        ],
+        "area": 0.01302565586419753,
+        "class": "occluded",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          1041,
+          717,
+          1188,
+          774
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1114.5,
+          745.5
+        ],
+        "area": 0.004040798611111111,
+        "class": "left",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          1101,
+          775,
+          1192,
+          919
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1146.5,
+          847.0
+        ],
+        "area": 0.006319444444444444,
+        "class": "mid",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          1156,
+          663,
+          1257,
+          792
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1206.5,
+          727.5
+        ],
+        "area": 0.006283275462962963,
+        "class": "left",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          963,
+          342,
+          1035,
+          483
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          999.0,
+          412.5
+        ],
+        "area": 0.004895833333333334,
+        "class": "occluded",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          892,
+          372,
+          959,
+          457
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          925.5,
+          414.5
+        ],
+        "area": 0.0027464313271604937,
+        "class": "occluded",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          1042,
+          431,
+          1142,
+          553
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1092.0,
+          492.0
+        ],
+        "area": 0.005883487654320988,
+        "class": "occluded",
+        "frame_id": 6
+      },
+      {
+        "bbox": [
+          971,
+          233,
+          1116,
+          311
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1043.5,
+          272.0
+        ],
+        "area": 0.005454282407407408,
+        "class": "occluded",
+        "frame_id": 6
+      }
+    ],
+    [
+      {
+        "bbox": [
+          1051,
+          836,
+          1133,
+          1005
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1092.0,
+          920.5
+        ],
+        "area": 0.0066830632716049386,
+        "class": "mid",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          976,
+          486,
+          1061,
+          601
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1018.5,
+          543.5
+        ],
+        "area": 0.0047140239197530865,
+        "class": "mid",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          1165,
+          781,
+          1315,
+          842
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1240.0,
+          811.5
+        ],
+        "area": 0.00441261574074074,
+        "class": "left",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          1126,
+          654,
+          1267,
+          765
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1196.5,
+          709.5
+        ],
+        "area": 0.007547743055555556,
+        "class": "right",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          1050,
+          417,
+          1132,
+          597
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1091.0,
+          507.0
+        ],
+        "area": 0.007118055555555555,
+        "class": "occluded",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          1360,
+          669,
+          1451,
+          798
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1405.5,
+          733.5
+        ],
+        "area": 0.0056611689814814814,
+        "class": "left",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          1426,
+          693,
+          1484,
+          810
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1455.0,
+          751.5
+        ],
+        "area": 0.0032725694444444443,
+        "class": "left",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          1348,
+          553,
+          1426,
+          661
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1387.0,
+          607.0
+        ],
+        "area": 0.0040625,
+        "class": "occluded",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          1254,
+          587,
+          1352,
+          760
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1303.0,
+          673.5
+        ],
+        "area": 0.008176118827160494,
+        "class": "occluded",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          1461,
+          558,
+          1532,
+          683
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1496.5,
+          620.5
+        ],
+        "area": 0.004279996141975309,
+        "class": "occluded",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          596,
+          274,
+          750,
+          374
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          673.0,
+          324.0
+        ],
+        "area": 0.0074266975308641976,
+        "class": "occluded",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          1008,
+          319,
+          1139,
+          402
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1073.5,
+          360.5
+        ],
+        "area": 0.005243537808641975,
+        "class": "occluded",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          1140,
+          117,
+          1218,
+          185
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1179.0,
+          151.0
+        ],
+        "area": 0.0025578703703703705,
+        "class": "right",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          932,
+          210,
+          1049,
+          276
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          990.5,
+          243.0
+        ],
+        "area": 0.0037239583333333335,
+        "class": "occluded",
+        "frame_id": 7
+      },
+      {
+        "bbox": [
+          1128,
+          291,
+          1192,
+          387
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1160.0,
+          339.0
+        ],
+        "area": 0.002962962962962963,
+        "class": "left",
+        "frame_id": 7
+      }
+    ],
+    [
+      {
+        "bbox": [
+          975,
+          655,
+          1060,
+          786
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1017.5,
+          720.5
+        ],
+        "area": 0.0053698881172839505,
+        "class": "occluded",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1051,
+          840,
+          1109,
+          975
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1080.0,
+          907.5
+        ],
+        "area": 0.0037760416666666667,
+        "class": "mid",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1172,
+          903,
+          1229,
+          1021
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1200.5,
+          962.0
+        ],
+        "area": 0.0032436342592592595,
+        "class": "mid",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1268,
+          764,
+          1357,
+          905
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1312.5,
+          834.5
+        ],
+        "area": 0.006051793981481482,
+        "class": "left",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1143,
+          719,
+          1314,
+          870
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1228.5,
+          794.5
+        ],
+        "area": 0.012452256944444445,
+        "class": "occluded",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1378,
+          735,
+          1504,
+          859
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1441.0,
+          797.0
+        ],
+        "area": 0.007534722222222222,
+        "class": "occluded",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1302,
+          645,
+          1425,
+          716
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1363.5,
+          680.5
+        ],
+        "area": 0.004211516203703703,
+        "class": "left",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1076,
+          577,
+          1224,
+          664
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1150.0,
+          620.5
+        ],
+        "area": 0.006209490740740741,
+        "class": "left",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1003,
+          468,
+          1055,
+          612
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1029.0,
+          540.0
+        ],
+        "area": 0.003611111111111111,
+        "class": "mid",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          998,
+          340,
+          1077,
+          432
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1037.5,
+          386.0
+        ],
+        "area": 0.0035050154320987654,
+        "class": "mid",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1121,
+          422,
+          1188,
+          546
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1154.5,
+          484.0
+        ],
+        "area": 0.004006558641975308,
+        "class": "mid",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1095,
+          518,
+          1215,
+          611
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1155.0,
+          564.5
+        ],
+        "area": 0.005381944444444444,
+        "class": "right",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1444,
+          605,
+          1538,
+          745
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1491.0,
+          675.0
+        ],
+        "area": 0.0063464506172839505,
+        "class": "occluded",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1303,
+          534,
+          1445,
+          634
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1374.0,
+          584.0
+        ],
+        "area": 0.006847993827160494,
+        "class": "occluded",
+        "frame_id": 8
+      },
+      {
+        "bbox": [
+          1435,
+          326,
+          1539,
+          454
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1487.0,
+          390.0
+        ],
+        "area": 0.006419753086419753,
+        "class": "occluded",
+        "frame_id": 8
+      }
+    ],
+    [
+      {
+        "bbox": [
+          1115,
+          810,
+          1186,
+          967
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1150.5,
+          888.5
+        ],
+        "area": 0.005375675154320987,
+        "class": "mid",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          887,
+          603,
+          977,
+          639
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          932.0,
+          621.0
+        ],
+        "area": 0.0015625,
+        "class": "left",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1173,
+          827,
+          1280,
+          941
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1226.5,
+          884.0
+        ],
+        "area": 0.005882523148148148,
+        "class": "right",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1398,
+          840,
+          1499,
+          901
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1448.5,
+          870.5
+        ],
+        "area": 0.0029711612654320986,
+        "class": "right",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1323,
+          809,
+          1442,
+          884
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1382.5,
+          846.5
+        ],
+        "area": 0.004304108796296296,
+        "class": "left",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1334,
+          750,
+          1439,
+          829
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1386.5,
+          789.5
+        ],
+        "area": 0.004000289351851852,
+        "class": "right",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1292,
+          747,
+          1338,
+          891
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1315.0,
+          819.0
+        ],
+        "area": 0.0031944444444444446,
+        "class": "mid",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1171,
+          702,
+          1290,
+          845
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1230.5,
+          773.5
+        ],
+        "area": 0.008206500771604938,
+        "class": "occluded",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1278,
+          645,
+          1405,
+          765
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1341.5,
+          705.0
+        ],
+        "area": 0.007349537037037037,
+        "class": "occluded",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1001,
+          519,
+          1052,
+          638
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1026.5,
+          578.5
+        ],
+        "area": 0.0029267939814814816,
+        "class": "mid",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          941,
+          350,
+          1002,
+          440
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          971.5,
+          395.0
+        ],
+        "area": 0.0026475694444444446,
+        "class": "right",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1014,
+          381,
+          1059,
+          500
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1036.5,
+          440.5
+        ],
+        "area": 0.0025824652777777777,
+        "class": "mid",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1061,
+          510,
+          1171,
+          670
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1116.0,
+          590.0
+        ],
+        "area": 0.008487654320987654,
+        "class": "occluded",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1248,
+          592,
+          1284,
+          682
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1266.0,
+          637.0
+        ],
+        "area": 0.0015625,
+        "class": "mid",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1188,
+          587,
+          1259,
+          709
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1223.5,
+          648.0
+        ],
+        "area": 0.004177276234567901,
+        "class": "occluded",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1255,
+          508,
+          1374,
+          632
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1314.5,
+          570.0
+        ],
+        "area": 0.007116126543209877,
+        "class": "occluded",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1431,
+          501,
+          1532,
+          619
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1481.5,
+          560.0
+        ],
+        "area": 0.005747492283950617,
+        "class": "occluded",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1385,
+          451,
+          1470,
+          527
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1427.5,
+          489.0
+        ],
+        "area": 0.003115354938271605,
+        "class": "occluded",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1081,
+          250,
+          1164,
+          358
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1122.5,
+          304.0
+        ],
+        "area": 0.004322916666666667,
+        "class": "occluded",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          917,
+          72,
+          1025,
+          108
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          971.0,
+          90.0
+        ],
+        "area": 0.001875,
+        "class": "left",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          888,
+          300,
+          1002,
+          354
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          945.0,
+          327.0
+        ],
+        "area": 0.00296875,
+        "class": "right",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          935,
+          218,
+          1025,
+          260
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          980.0,
+          239.0
+        ],
+        "area": 0.0018229166666666667,
+        "class": "left",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          956,
+          263,
+          1076,
+          310
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1016.0,
+          286.5
+        ],
+        "area": 0.0027199074074074074,
+        "class": "right",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1075,
+          386,
+          1145,
+          457
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1110.0,
+          421.5
+        ],
+        "area": 0.002396797839506173,
+        "class": "left",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1104,
+          368,
+          1166,
+          402
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1135.0,
+          385.0
+        ],
+        "area": 0.0010165895061728396,
+        "class": "left",
+        "frame_id": 9
+      },
+      {
+        "bbox": [
+          1246,
+          143,
+          1323,
+          218
+        ],
+        "score": null,
+        "occluded": false,
+        "centroid": [
+          1284.5,
+          180.5
+        ],
+        "area": 0.002785011574074074,
+        "class": "right",
+        "frame_id": 9
+      }
+    ]
+  ]
+}
